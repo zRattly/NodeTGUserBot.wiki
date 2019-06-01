@@ -41,8 +41,8 @@ path = string(valid file path)
 * event String
 * reply_id String(or null if the message wasn't replying to anything)
 * id String
-* from [Peer](github.com/zRattly/NodeTGUserBot/wiki/Peer)
-* to [Peer](github.com/zRattly/NodeTGUserBot/wiki/Peer)
+* from Peer
+* to Peer
 * flags Integer
 * out Boolean
 * unread Boolean
