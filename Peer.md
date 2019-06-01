@@ -1,7 +1,7 @@
 # Peer Object
 
 The peer is an object containing all informations of an user.
-In our example, msg.**to** is the peer object.
+For example, msg.**to** is a peer object.
 
 ## Object:
 
@@ -43,7 +43,7 @@ message = string
 
 path = string(path to an image)
 
-### `peer.foward(id)`
+### `peer.forward(id)`
 
 id = string(id of the message to foward)
 
